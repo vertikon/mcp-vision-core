@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/memory"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-vision-core/internal/ai/memory"
+	"github.com/vertikon/mcp-vision-core/internal/domain/entities"
 )
 
 // ConsolidateMemoryInput represents input for ConsolidateMemory use case
